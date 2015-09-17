@@ -1,4 +1,4 @@
-Determines whether all of the provided arrays are the same length and contain the same elements in the same order.
+Determines whether all of the provided arrays are the same length and contain the same elements in the same order. Two elements are considered to be the same if they are [strictly equal](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness).
 
 ## Syntax
     Array.equal([array1[, ...][, arrayN]])
