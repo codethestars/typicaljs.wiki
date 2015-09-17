@@ -1,4 +1,4 @@
-Copies the [own, enumerable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Enumerability_and_ownership_of_properties) properties and their values from one or more objects into a new object.
+**[[Object|Object]].copy** copies the [own, enumerable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Enumerability_and_ownership_of_properties) properties and their values from one or more objects into a new object.
 
 ## Syntax
     Object.copy([object1[, ...][, objectN]])
