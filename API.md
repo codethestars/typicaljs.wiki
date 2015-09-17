@@ -1,4 +1,4 @@
 Welcome to the typicaljs wiki! So far, this wiki is being used solely for documenting the API. Click one of the modules below to explore that module's API.
 
-* asdf
-* [Array]
+* [[Object|Object]]
+* [[Array|Array]]
