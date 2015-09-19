@@ -1,4 +1,4 @@
-[Contact me](../../../) first so I'm at least aware that you're planning on contributing.
+[Contact me](../../) first so I'm at least aware that you're planning on contributing.
 
 ##Dependencies
 1. [Node.js](https://nodejs.org/)
