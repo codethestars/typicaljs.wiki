@@ -3,6 +3,7 @@
 ##Dependencies
 1. [Node.js](https://nodejs.org/)
 2. r.js (`npm install -g r.js`)
+3. AMDclean (`npm install amdclean --save-dev`)
 
 ##Guidelines
 * Each module's code should pass [JSLint](http://www.jslint.com) with no options. The only global variable allowed is `define`.
